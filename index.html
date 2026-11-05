@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GardeRobe - Politique de confidentialité</title>
+<style>
+  :root { color-scheme: light; --linen: #F1EDE3; --surface: #F8F5EE; --ink: #3B3A2E; --muted: #66655A; --sage: #566D4D; --line: #CFC9BA; }
+  * { box-sizing: border-box; }
+  html { background: var(--linen); }
+  body { margin: 0; padding: 48px 20px 64px; background: var(--linen); color: var(--ink);
+         font: 17px/1.6 "Source Sans 3", "Source Sans Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; }
+  h1, h2 { font-family: Fraunces, Georgia, "Times New Roman", serif; font-weight: 600; line-height: 1.2; }
+  h1 { font-size: 2rem; margin: 0 0 8px; }
+  h2 { font-size: 1.35rem; font-weight: 500; margin: 40px 0 8px; }
+  p, li { max-width: 68ch; }
+  ul { padding-left: 1.2em; }
+  li + li { margin-top: 6px; }
+  .updated { color: var(--muted); margin: 0 0 32px; }
+  .key { background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 16px 24px; }
+  a { color: var(--sage); text-underline-offset: 3px; }
+  ::selection { background: #DCE5D3; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Politique de confidentialité de GardeRobe</h1>
+  <p class="updated">Dernière mise à jour : 5 novembre 2026</p>
+
+  <p class="key"><strong>En bref : tes photos et ta garde-robe restent sur ton téléphone.</strong> GardeRobe n'a ni compte, ni serveur, ni publicité, ni outil de mesure d'audience. Tes photos, tes vêtements, tes tenues et ton journal ne sont jamais envoyés à l'éditeur de l'appli.</p>
+
+  <h2>Les données que tu mets dans l'appli</h2>
+  <p>Les photos de tes vêtements, leurs descriptions, tes tenues, ton journal des tenues portées, tes voyages, ta ville et tes réglages sont enregistrés uniquement dans le stockage privé de l'appli, sur ton téléphone. Nous n'y avons pas accès.</p>
+  <p>La sauvegarde automatique d'Android est désactivée pour GardeRobe : ces données ne partent pas dans ton compte Google. Tu peux exporter une sauvegarde zip quand tu le décides, et c'est toi qui choisis où l'envoyer.</p>
+
+  <h2>Quand l'appli utilise Internet</h2>
+  <p>GardeRobe se connecte à Internet dans trois cas seulement (plus les services d'Android décrits plus bas) :</p>
+  <ul>
+    <li><strong>La météo.</strong> Pour proposer ta tenue, l'appli envoie les coordonnées de ta ville (latitude et longitude) au service <a href="https://open-meteo.com/">Open-Meteo</a>, qui renvoie les prévisions. Aucun identifiant n'est envoyé avec.</li>
+    <li><strong>La recherche de ville.</strong> Le nom de ville que tu tapes est envoyé à Open-Meteo pour trouver la bonne ville.</li>
+    <li><strong>Le modèle d'IA, si tu le choisis.</strong> Le modèle Gemma est téléchargé une fois depuis <a href="https://huggingface.co/">Hugging Face</a> quand tu le demandes dans les Réglages. Il fonctionne ensuite entièrement sur ton téléphone : tes photos et tes tenues ne lui sont jamais envoyées en ligne.</li>
+  </ul>
+  <p>Comme pour toute connexion, ces services voient l'adresse IP de ton téléphone. Leurs propres politiques de confidentialité s'appliquent.</p>
+  <h2>Le détourage des photos</h2>
+  <p>Le détourage automatique du fond utilise ML Kit de Google, fourni par les services Google Play. Il fonctionne sur le téléphone : <strong>tes photos ne sont jamais envoyées</strong>, ni à Google ni à personne. ML Kit envoie en revanche à Google, en HTTPS, des informations de diagnostic et de statistiques d'usage, que Google ne partage pas avec des tiers :</p>
+  <ul>
+    <li>des informations sur le téléphone (fabricant, modèle, version d'Android, accélérateurs de calcul) et sur l'appli (nom, version) ;</li>
+    <li>un identifiant de l'appareil et des identifiants propres à l'installation ;</li>
+    <li>des mesures de performance (durée du détourage), la configuration utilisée (format et résolution de l'image) et la taille des données traitées.</li>
+  </ul>
+  <p>Pour en savoir plus : <a href="https://developers.google.com/ml-kit/android-data-disclosure">la page de Google sur les données de ML Kit</a>. Une pièce ajoutée sans photo n'utilise pas ML Kit.</p>
+
+  <h2>Ta position</h2>
+  <p>Si tu appuies sur « Utiliser ma position », l'appli lit une seule fois ta position approximative. Le service de géocodage d'Android (fourni par Google sur la plupart des téléphones) la transforme en nom de ville. Cette position approximative est ensuite gardée sur le téléphone comme emplacement de ta ville et envoyée à Open-Meteo pour la météo. L'appli ne demande jamais ta position précise et ne la suit pas en arrière-plan. Tu peux aussi chercher ta ville par son nom, sans donner ta position.</p>
+
+  <h2>Les notifications</h2>
+  <p>Si tu l'autorises, l'appli t'envoie un rappel la veille d'un voyage ou d'une tenue prévue. Ces rappels sont programmés sur le téléphone.</p>
+
+  <h2>Supprimer tes données</h2>
+  <p>Tu peux supprimer tes pièces, tenues et voyages dans l'appli. Désinstaller GardeRobe efface toutes ses données du téléphone. Comme nous ne gardons rien, il n'y a rien d'autre à supprimer de notre côté.</p>
+
+  <h2>Enfants</h2>
+  <p>GardeRobe ne s'adresse pas aux enfants de moins de 13 ans.</p>
+
+  <h2>Changements</h2>
+  <p>Si cette politique change, la nouvelle version sera publiée sur cette page avec sa date.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question : <a href="mailto:loicnogier@ik.me">loicnogier@ik.me</a></p>
+</main>
+</body>
+</html>
